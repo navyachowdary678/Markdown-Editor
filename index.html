@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Glass Markdown Editor</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="header-glass">
+    <div class="logo">⚡ Markdown Studio</div>
+
+    <div class="toolbar">
+        <button data-action="bold"><b>B</b></button>
+        <button data-action="italic"><i>I</i></button>
+        <button data-action="h1">H1</button>
+        <button data-action="h2">H2</button>
+        <button data-action="ul">• List</button>
+        <button data-action="ol">1. List</button>
+        <button data-action="quote">❝</button>
+        <button data-action="code">`</button>
+        <button data-action="blockcode">{ }</button>
+        <button data-action="link">🔗</button>
+        <button data-action="image">🖼</button>
+        <button data-action="hr">─</button>
+
+        <button id="copy-md">Copy MD</button>
+        <button id="copy-html">Copy HTML</button>
+        <button id="export-md">Export MD</button>
+        <button id="export-html">Export HTML</button>
+        <button id="clear-editor" class="danger">Clear</button>
+
+        <button id="fullscreen-toggle">⛶</button>
+        <button id="theme-toggle">🌓</button>
+    </div>
+</header>
+
+<div class="workspace">
+    <textarea id="markdown" placeholder="Write Markdown here..."></textarea>
+
+    <div id="preview" class="preview-area"></div>
+</div>
+
+<footer class="stats">
+    <span id="word-count">0 words</span>
+    <span id="char-count">0 chars</span>
+</footer>
+
+<!-- Modal -->
+<div id="modal" class="modal hidden">
+    <div class="modal-box">
+        <h2>Clear All?</h2>
+        <p>This action cannot be undone.</p>
+
+        <div class="modal-actions">
+            <button id="confirm-clear" class="danger">Yes, Clear</button>
+            <button id="cancel-clear">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
